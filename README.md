@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r"""# Hi, I'm Muhammad Haroon Nafees 👋
+ Hi, I'm Muhammad Haroon Nafees 👋
 
 ### Lead Full-Stack & AI Engineer | AI-Augmented Delivery | AWS Cloud | MENA & GCC
 
