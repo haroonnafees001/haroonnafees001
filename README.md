@@ -1,11 +1,11 @@
 # Hi, I'm Muhammad Haroon Nafees 👋
-### Lead Full-Stack & AI Engineer | AI-Augmented Delivery | AWS Cloud | MENA & GCC
+AI Solutions Engineer | AWS Cloud | LLMs, RAG & AI Agents | Forward Deployed Engineer | Customer-Facing Engineering
 
-I'm a technical leader and hands-on engineer with **9+ years of experience** building and delivering production-grade software across Pakistan, Bahrain, and the wider GCC region.
+I’m an AI Solutions Engineer and customer-facing technical leader with 9+ years of experience designing, building, and delivering production-grade software and AI solutions across Pakistan, Bahrain, and the wider GCC region.
 
-I work at the intersection of **full-stack engineering, applied AI, cloud infrastructure, and technical delivery**. I enjoy turning complex business requirements into reliable products, leading engineering teams, and helping organisations move from ideas to production.
+I work closely with customers, founders, and business stakeholders to understand their challenges, translate business requirements into technical solutions, and drive implementation from discovery to production. Combining expertise in LLMs, RAG, AI Agents, AWS Cloud, and Full-Stack Engineering, I bridge the gap between customer needs and engineering execution.
 
-I also work directly with clients and founders: clarifying requirements, shaping architecture, aligning design and engineering, and taking ownership of delivery end to end.
+My focus is on building practical AI solutions, integrating intelligent systems into existing business workflows, solving complex technical challenges, and ensuring successful customer adoption. I take ownership of the entire solution lifecycle — from technical discovery and architecture to hands-on development, deployment, and ongoing optimisation.
 
 ---
 
