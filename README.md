@@ -1,5 +1,4 @@
- Hi, I'm Muhammad Haroon Nafees 👋
-
+# Hi, I'm Muhammad Haroon Nafees 👋
 ### Lead Full-Stack & AI Engineer | AI-Augmented Delivery | AWS Cloud | MENA & GCC
 
 I'm a technical leader and hands-on engineer with **9+ years of experience** building and delivering production-grade software across Pakistan, Bahrain, and the wider GCC region.
