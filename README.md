@@ -5,7 +5,7 @@ I’m an AI Solutions Engineer and customer-facing technical leader with 9+ year
 
 I work closely with customers, founders, and business stakeholders to understand their challenges, translate business requirements into technical solutions, and drive implementation from discovery to production. Combining expertise in LLMs, RAG, AI Agents, AWS Cloud, and Full-Stack Engineering, I bridge the gap between customer needs and engineering execution.
 
-My focus is on building practical AI solutions, integrating intelligent systems into existing business workflows, solving complex technical challenges, and ensuring successful customer adoption. I take ownership of the entire solution lifecycle — from technical discovery and architecture to hands-on development, deployment, and ongoing optimisation.
+My focus is on building practical AI solutions, integrating intelligent systems into existing business workflows, solving complex technical challenges, and ensuring successful customer adoption. I take ownership of the entire solution lifecycle from technical discovery and architecture to hands-on development, deployment, and ongoing optimisation.
 
 ---
 
