@@ -150,14 +150,3 @@ I'm comfortable moving between hands-on implementation and technical leadership 
 - **Email:** [mharoonnafees@gmail.com](mailto:mharoonnafees@gmail.com)
 
 - **LinkedIn:** [linkedin.com/in/haroon-nafees](https://www.linkedin.com/in/haroon-nafees)
-
-- **Location:** Karachi, Pakistan
-
-- **Relocation:** Open to relocation
-
----
-
-*Thanks for visiting my profile. I'm interested in building useful technology, solving challenging engineering problems, and creating products where AI and software make a measurable difference.*
-
-"""
-
