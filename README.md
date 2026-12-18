@@ -23,23 +23,23 @@ I also work directly with clients and founders: clarifying requirements, shaping
 
 ## 🧠 Areas of Expertise
 
-| Area | Technologies & Focus |
+Area | Technologies & Focus 
 
 
 
-**AI & Automation** | OpenAI API, LangChain, RAG, Qdrant, pgvector, Whisper (STT), LLM guardrails, multilingual NLP, OCR, Docling, MCP, agentic coding, context engineering |
+**AI & Automation** | OpenAI API, LangChain, RAG, Qdrant, pgvector, Whisper (STT), LLM guardrails, multilingual NLP, OCR, Docling, MCP, agentic coding, context engineering 
 
-**Backend Engineering** | Node.js, Express.js, NestJS, Python, FastAPI, GraphQL, REST APIs, microservices, API gateways, JWT, RBAC |
+**Backend Engineering** | Node.js, Express.js, NestJS, Python, FastAPI, GraphQL, REST APIs, microservices, API gateways, JWT, RBAC 
 
-**Frontend Engineering** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit, TanStack Query, SSR, RTL/bidirectional interfaces |
+**Frontend Engineering** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit, TanStack Query, SSR, RTL/bidirectional interfaces 
 
-**Mobile Development** | React Native, Expo, Ionic, cross-platform application development |
+**Mobile Development** | React Native, Expo, Ionic, cross-platform application development 
 
-**Cloud & DevOps** | AWS, Docker, Kubernetes, Nginx, PM2, Vercel, GitHub Actions, CI/CD, multi-region architecture, disaster recovery |
+**Cloud & DevOps** | AWS, Docker, Kubernetes, Nginx, PM2, Vercel, GitHub Actions, CI/CD, multi-region architecture, disaster recovery 
 
-**Data & Real-Time Systems** | PostgreSQL, MySQL, MongoDB, Redis, Qdrant, WebSocket, WebRTC, Server-Sent Events, Supabase Realtime |
+**Data & Real-Time Systems** | PostgreSQL, MySQL, MongoDB, Redis, Qdrant, WebSocket, WebRTC, Server-Sent Events, Supabase Realtime 
 
-**Quality & Performance** | Jest, React Testing Library, Cypress, Swagger/OpenAPI, Lighthouse, Core Web Vitals |
+**Quality & Performance** | Jest, React Testing Library, Cypress, Swagger/OpenAPI, Lighthouse, Core Web Vitals 
 
 ## 💡 What I'm Interested In
 
