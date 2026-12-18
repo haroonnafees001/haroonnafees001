@@ -23,10 +23,6 @@ I also work directly with clients and founders: clarifying requirements, shaping
 
 ## 🧠 Areas of Expertise
 
-Area | Technologies & Focus 
-
-
-
 **AI & Automation** | OpenAI API, LangChain, RAG, Qdrant, pgvector, Whisper (STT), LLM guardrails, multilingual NLP, OCR, Docling, MCP, agentic coding, context engineering 
 
 **Backend Engineering** | Node.js, Express.js, NestJS, Python, FastAPI, GraphQL, REST APIs, microservices, API gateways, JWT, RBAC 
