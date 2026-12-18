@@ -161,8 +161,3 @@ I'm comfortable moving between hands-on implementation and technical leadership 
 
 """
 
-path = Path("/mnt/data/README.md")
-
-path.write_text(readme, encoding="utf-8")
-
-print(f"Created {path} ({len(readme.splitlines())} lines, {path.stat().st_size} bytes)")
